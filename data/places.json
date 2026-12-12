@@ -1,5 +1,5 @@
 {
-  "regions": ["서울", "부산", "강릉", "제주도"],
+  "regions": ["서울", "부산", "강릉", "제주도", "강원도"],
   "places": [
     {
       "region": "서울",
@@ -119,6 +119,41 @@
       "desc": "해돋이 명소로 이름난 동해안 바닷가",
       "kind": "해변",
       "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=03c0a3c8-82c9-4fe8-aeab-adf5e613822b"
+    },
+    {
+      "region": "강원도",
+      "name": "설악산",
+      "desc": "울산바위와 권금성이 있는 강원의 대표 명산",
+      "kind": "산",
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f7b69672-3681-4d85-8516-21d69f29fc72"
+    },
+    {
+      "region": "강원도",
+      "name": "낙산사",
+      "desc": "671년 의상대사가 세운 동해 바다의 관음성지",
+      "kind": "사찰",
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=e4d4eb0f-61c5-4381-a914-a23bac522aed"
+    },
+    {
+      "region": "강원도",
+      "name": "월정사 전나무숲길",
+      "desc": "일주문에서 월정사까지 이어지는 천년의 전나무숲",
+      "kind": "숲길",
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=27d723fd-07c3-4238-bc29-c57913e0caf5"
+    },
+    {
+      "region": "강원도",
+      "name": "소양강스카이워크",
+      "desc": "소양강 위로 174m 뻗은 투명 유리 바닥 다리",
+      "kind": "스카이워크",
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=aacbc2aa-ed40-4fe5-a309-945e439c608b"
+    },
+    {
+      "region": "강원도",
+      "name": "청령포",
+      "desc": "단종의 유배 이야기가 남은 영월의 명소",
+      "kind": "유적",
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=9f579636-541e-4657-8ed0-82bd35ae607c"
     }
   ]
 }
