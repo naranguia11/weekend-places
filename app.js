@@ -71,6 +71,25 @@ function renderCards() {
     src.textContent = '참고한 곳 보기';
 
     li.append(kind, name, desc, src);
+
+    if (p.image) {
+      const fig = document.createElement('figure');
+      fig.className = 'photo';
+
+      const img = document.createElement('img');
+      img.src = p.image;
+      img.alt = p.name + ' 임시 그림';
+      img.loading = 'lazy';
+      // 이미지를 못 불러오면 사진 영역만 없애서 카드가 깨지지 않게 한다.
+      img.addEventListener('error', () => fig.remove());
+
+      const cap = document.createElement('figcaption');
+      cap.textContent = '출처: 직접 그린 임시 그림';
+
+      fig.append(img, cap);
+      li.prepend(fig);
+    }
+
     list.append(li);
   }
   contentEl.replaceChildren(list);

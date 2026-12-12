@@ -78,6 +78,16 @@ h1 { margin: 0 0 4px; font-size: 26px; letter-spacing: -0.02em; }
   flex-direction: column;
   gap: 8px;
 }
+.photo { margin: 0; }
+.photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+  background: var(--accent-soft);
+}
+.photo figcaption { margin-top: 4px; font-size: 11px; color: var(--muted); }
 .kind {
   align-self: flex-start;
   background: var(--accent-soft);
