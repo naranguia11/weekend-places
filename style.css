@@ -40,6 +40,27 @@ h1 { margin: 0 0 4px; font-size: 26px; letter-spacing: -0.02em; }
 }
 .region .count { margin-left: 6px; font-weight: 500; opacity: 0.75; }
 
+.filters { margin-bottom: 20px; }
+.toggle {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.toggle:hover { border-color: var(--accent); }
+.toggle:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.toggle[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 .cards {
   list-style: none;
   margin: 0;
