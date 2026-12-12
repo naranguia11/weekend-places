@@ -1,0 +1,20 @@
+name: 데이터 검사
+
+# PR 을 올리거나 고칠 때마다 data/places.json 을 자동으로 검사한다.
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check-data:
+    name: check-data
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 내려받기
+        uses: actions/checkout@v4
+
+      - name: places.json 검사
+        run: python3 scripts/check_places.py
