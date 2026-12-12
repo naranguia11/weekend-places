@@ -10,6 +10,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "places.json"
 
+# 우리 약속: 한 줄 설명(desc)은 30자 이내
+DESC_MAX = 30
+
 problems = []
 
 
@@ -82,7 +85,9 @@ def main():
                 continue
             region = check_text(place, "region", where)
             check_text(place, "name", where)
-            check_text(place, "desc", where)
+            desc = check_text(place, "desc", where)
+            if desc is not None and len(desc.strip()) > DESC_MAX:
+                problem("%s: desc 가 %d자예요. %d자 이하로 줄여 주세요 (지금: %s)" % (where, len(desc.strip()), DESC_MAX, desc.strip()))
             if region is not None and region not in regions:
                 problem("%s: region(%s)이 regions 목록에 없어요" % (where, region))
             if not isinstance(place.get("indoor"), bool):
