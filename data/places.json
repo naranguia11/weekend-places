@@ -6,196 +6,224 @@
       "name": "경복궁",
       "desc": "1395년에 세운 조선의 법궁",
       "kind": "궁궐",
-      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=443caffd-74a6-4713-ba02-4b5520ef7e62"
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=443caffd-74a6-4713-ba02-4b5520ef7e62",
+      "image": "images/gyeongbokgung.svg"
     },
     {
       "region": "서울",
       "name": "창덕궁",
       "desc": "비밀의 정원 후원이 있는 세계유산 궁궐",
       "kind": "궁궐",
-      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=e06275fd-e065-4c90-806e-cbe5c1ba44e6"
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=e06275fd-e065-4c90-806e-cbe5c1ba44e6",
+      "image": "images/changdeokgung.svg"
     },
     {
       "region": "서울",
       "name": "북촌한옥마을",
       "desc": "경복궁과 창덕궁 사이에 한옥이 모인 마을",
       "kind": "마을",
-      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=8d9eae22-bfca-4126-b761-cab190c69ad7"
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=8d9eae22-bfca-4126-b761-cab190c69ad7",
+      "image": "images/bukchon.svg"
     },
     {
       "region": "서울",
       "name": "남산서울타워",
       "desc": "남산 정상에서 서울을 360도로 보는 전망대",
       "kind": "전망대",
-      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=319e3058-5c35-411e-bd47-f2b8c9330724"
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=319e3058-5c35-411e-bd47-f2b8c9330724",
+      "image": "images/namsan-tower.svg"
     },
     {
       "region": "서울",
       "name": "국립중앙박물관",
       "desc": "구석기부터 현대까지 한국 역사를 보는 박물관",
       "kind": "박물관",
-      "source": "https://archive.visitseoul.net/ko/contents/ARP008871"
+      "source": "https://archive.visitseoul.net/ko/contents/ARP008871",
+      "image": "images/national-museum-korea.svg"
     },
     {
       "region": "서울",
       "name": "북한산",
       "desc": "서울 가까이에서 오르는 북한산국립공원",
       "kind": "산",
-      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=3e19f55b-e42b-459f-b6b8-737e32d19a4e"
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=3e19f55b-e42b-459f-b6b8-737e32d19a4e",
+      "image": "images/bukhansan.svg"
     },
     {
       "region": "부산",
       "name": "해운대해수욕장",
       "desc": "약 1.5km 백사장이 펼쳐진 부산 대표 해변",
       "kind": "해변",
-      "source": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201001001000&uc_seq=373&lang_cd=ko"
+      "source": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201001001000&uc_seq=373&lang_cd=ko",
+      "image": "images/haeundae.svg"
     },
     {
       "region": "부산",
       "name": "광안리해수욕장",
       "desc": "광안대교 야경으로 유명한 도심 속 해변",
       "kind": "해변",
-      "source": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201001001000&uc_seq=377&lang_cd=ko"
+      "source": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201001001000&uc_seq=377&lang_cd=ko",
+      "image": "images/gwangalli.svg"
     },
     {
       "region": "부산",
       "name": "감천문화마을",
       "desc": "계단식 파스텔톤 집과 벽화가 어우러진 마을",
       "kind": "마을",
-      "source": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201001001000&uc_seq=365&lang_cd=ko"
+      "source": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201001001000&uc_seq=365&lang_cd=ko",
+      "image": "images/gamcheon.svg"
     },
     {
       "region": "부산",
       "name": "해동용궁사",
       "desc": "바다와 맞닿은 해안 절벽 위의 사찰",
       "kind": "사찰",
-      "source": "https://visitbusan.net/archive/dataSearch/view.nm?dataSid=METADATA009875"
+      "source": "https://visitbusan.net/archive/dataSearch/view.nm?dataSid=METADATA009875",
+      "image": "images/haedong-yonggungsa.svg"
     },
     {
       "region": "부산",
       "name": "태종대",
       "desc": "절벽과 바다가 맞닿은 부산의 오랜 명소",
       "kind": "해안",
-      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=50808ba3-52ae-4250-8652-1bb30c4fa6e2"
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=50808ba3-52ae-4250-8652-1bb30c4fa6e2",
+      "image": "images/taejongdae.svg"
     },
     {
       "region": "부산",
       "name": "국립해양박물관",
       "desc": "바다의 역사와 문화를 한눈에 보는 박물관",
       "kind": "박물관",
-      "source": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201001001000&uc_seq=257&lang_cd=ko"
+      "source": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201001001000&uc_seq=257&lang_cd=ko",
+      "image": "images/national-maritime-museum.svg"
     },
     {
       "region": "강릉",
       "name": "오죽헌",
       "desc": "신사임당과 율곡 이이의 생가, 보물 제165호",
       "kind": "고택",
-      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=04d56d2d-698c-4695-8978-1d27f99e3a56"
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=04d56d2d-698c-4695-8978-1d27f99e3a56",
+      "image": "images/ojukheon.svg"
     },
     {
       "region": "강릉",
       "name": "선교장",
       "desc": "99칸 규모의 조선 시대 사대부 상류 주택",
       "kind": "고택",
-      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S0202/sub02_03_03/view.do?cid=256&orderBy=B&pageIndex=1"
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S0202/sub02_03_03/view.do?cid=256&orderBy=B&pageIndex=1",
+      "image": "images/seonggyojang.svg"
     },
     {
       "region": "강릉",
       "name": "경포대",
       "desc": "관동팔경 가운데 으뜸으로 꼽히는 경포호의 누정",
       "kind": "누정",
-      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=03c0a3c8-82c9-4fe8-aeab-adf5e613822b"
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=03c0a3c8-82c9-4fe8-aeab-adf5e613822b",
+      "image": "images/gyeongpodae.svg"
     },
     {
       "region": "강릉",
       "name": "안목해변",
       "desc": "강릉 커피거리가 형성된 바닷가",
       "kind": "해변",
-      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S0101/sub02_02_02/view.do?cid=967"
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S0101/sub02_02_02/view.do?cid=967",
+      "image": "images/anmok-beach.svg"
     },
     {
       "region": "강릉",
       "name": "정동진",
       "desc": "해돋이 명소로 이름난 동해안 바닷가",
       "kind": "해변",
-      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=03c0a3c8-82c9-4fe8-aeab-adf5e613822b"
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=03c0a3c8-82c9-4fe8-aeab-adf5e613822b",
+      "image": "images/jeongdongjin.svg"
     },
     {
       "region": "강원도",
       "name": "설악산",
       "desc": "울산바위와 권금성이 있는 강원의 대표 명산",
       "kind": "산",
-      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f7b69672-3681-4d85-8516-21d69f29fc72"
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f7b69672-3681-4d85-8516-21d69f29fc72",
+      "image": "images/seoraksan.svg"
     },
     {
       "region": "강원도",
       "name": "낙산사",
       "desc": "671년 의상대사가 세운 동해 바다의 관음성지",
       "kind": "사찰",
-      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=e4d4eb0f-61c5-4381-a914-a23bac522aed"
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=e4d4eb0f-61c5-4381-a914-a23bac522aed",
+      "image": "images/naksansa.svg"
     },
     {
       "region": "강원도",
       "name": "월정사 전나무숲길",
       "desc": "일주문에서 월정사까지 이어지는 천년의 전나무숲",
       "kind": "숲길",
-      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=27d723fd-07c3-4238-bc29-c57913e0caf5"
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=27d723fd-07c3-4238-bc29-c57913e0caf5",
+      "image": "images/woljeongsa-fir-path.svg"
     },
     {
       "region": "강원도",
       "name": "소양강스카이워크",
       "desc": "소양강 위로 174m 뻗은 투명 유리 바닥 다리",
       "kind": "스카이워크",
-      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=aacbc2aa-ed40-4fe5-a309-945e439c608b"
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=aacbc2aa-ed40-4fe5-a309-945e439c608b",
+      "image": "images/soyanggang-skywalk.svg"
     },
     {
       "region": "강원도",
       "name": "청령포",
       "desc": "단종의 유배 이야기가 남은 영월의 명소",
       "kind": "유적",
-      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=9f579636-541e-4657-8ed0-82bd35ae607c"
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=9f579636-541e-4657-8ed0-82bd35ae607c",
+      "image": "images/cheongnyeongpo.svg"
     },
     {
       "region": "제주도",
       "name": "성산일출봉",
       "desc": "분화구와 일출로 유명한 세계자연유산",
       "kind": "화산",
-      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349"
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349",
+      "image": "images/seongsan-ilchulbong.svg"
     },
     {
       "region": "제주도",
       "name": "한라산",
       "desc": "남한에서 가장 높은 제주의 국립공원 산",
       "kind": "산",
-      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500685"
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500685",
+      "image": "images/hallasan.svg"
     },
     {
       "region": "제주도",
       "name": "협재해수욕장",
       "desc": "비양도를 마주 보는 맑은 물빛의 서쪽 해변",
       "kind": "해변",
-      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500697"
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500697",
+      "image": "images/hyeopjae.svg"
     },
     {
       "region": "제주도",
       "name": "만장굴",
       "desc": "세계자연유산에 속한 제주의 대표 용암동굴",
       "kind": "동굴",
-      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500182"
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500182",
+      "image": "images/manjanggul.svg"
     },
     {
       "region": "제주도",
       "name": "천지연폭포",
       "desc": "서귀포를 대표하는 폭포와 난대림 산책길",
       "kind": "폭포",
-      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500618"
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500618",
+      "image": "images/cheonjiyeon.svg"
     },
     {
       "region": "제주도",
       "name": "국립제주박물관",
       "desc": "제주의 역사와 문화유산을 만나는 박물관",
       "kind": "박물관",
-      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500067"
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500067",
+      "image": "images/national-jeju-museum.svg"
     }
   ]
 }
