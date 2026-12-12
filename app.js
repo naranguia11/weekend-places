@@ -1,8 +1,15 @@
 const regionsEl = document.getElementById('regions');
 const contentEl = document.getElementById('content');
+const indoorBtn = document.getElementById('indoor-toggle');
 
 let data = null;
 let selected = null;
+let indoorOnly = false;
+
+// 고른 지역의 장소. '실내만'이 켜져 있으면 indoor 가 true 인 곳만.
+function visiblePlaces(region) {
+  return data.places.filter(p => p.region === region && (!indoorOnly || p.indoor === true));
+}
 
 function showNotice(text) {
   const div = document.createElement('div');
@@ -13,7 +20,7 @@ function showNotice(text) {
 
 function renderRegions() {
   regionsEl.replaceChildren(...data.regions.map(name => {
-    const count = data.places.filter(p => p.region === name).length;
+    const count = visiblePlaces(name).length;
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'region';
@@ -29,9 +36,13 @@ function renderRegions() {
 }
 
 function renderCards() {
-  const places = data.places.filter(p => p.region === selected);
-  if (places.length === 0) {
+  if (!data.places.some(p => p.region === selected)) {
     showNotice(selected + '의 갈 만한 곳은 아직 정리 중이에요.');
+    return;
+  }
+  const places = visiblePlaces(selected);
+  if (places.length === 0) {
+    showNotice(selected + '에는 비 오는 날 갈 만한 실내 장소가 아직 없어요.');
     return;
   }
   const list = document.createElement('ul');
@@ -70,6 +81,14 @@ function select(name) {
   renderRegions();
   renderCards();
 }
+
+indoorBtn.addEventListener('click', () => {
+  if (!data) return;
+  indoorOnly = !indoorOnly;
+  indoorBtn.setAttribute('aria-pressed', String(indoorOnly));
+  renderRegions();
+  renderCards();
+});
 
 async function init() {
   try {
